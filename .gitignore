@@ -6,3 +6,6 @@ firebase-debug.log
 
 # Large local-only media — host externally / use Git LFS if needed in the site
 *.mov
+
+# Local only since 06 Dec 2026, owner directive. The page lives in IERHUB.com/000-Dashboard.
+sales-and-referrals-2026.html
